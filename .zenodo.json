@@ -1,0 +1,6 @@
+{
+  "name": "3-Loop Wave Propulsion R&D Simulator",
+  "description": "Scientific telemetry and physics simulator for a propellantless three-loop wave propulsion spacecraft drive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
